@@ -1,0 +1,40 @@
+/*
+//This runt in Online Java Compiler(Programiz)
+class sleep{
+    private String name;
+    public void setName(String n){
+        name=n;
+    }
+    public String getName(){
+        return name;
+    }
+
+
+    public static void main(String[]args){
+        sleep s1 =new sleep();
+        s1.setName("ganza");
+        System.out.println(s1.getName());
+    
+}
+}
+*/
+
+//My Codes
+
+class sleep{
+    private String name;
+    public void setName(String n){
+        name=n;
+    }
+    public String getName(){
+        return name;
+    }
+
+public class Main{
+    public static void main(String[]args){
+        sleep s1 =new sleep();
+        s1.setName("ganza");
+        System.out.println(s1.getName());
+    }
+}
+}

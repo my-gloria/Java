@@ -1,0 +1,23 @@
+class student{
+String name;
+    int age;
+
+    void study(){
+        System.out.println("I started studying at 12:40 PM");
+    }
+    
+}
+
+public class Main{
+
+    public static void main(String[]args){
+        student s1=new student();
+
+        s1.name="ganza";
+        s1.age=15;
+
+        System.out.println("Hi!");
+        System.out.println(s1.name);
+        s1.study();
+    }
+}

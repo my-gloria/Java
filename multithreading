@@ -1,0 +1,27 @@
+//Simple java program to perfrom multithreading in Java
+class bankAccount{
+  int balance=1000;
+  synchronized void deposit(int amount){
+    balance+=amount;
+    System.out.println("Deposited :"+balance);
+  }
+  synchronized void withdraw(int amount){
+    if (balance>=amount){
+      balance-=amount;
+      System.out.println("Withdrew :"+balance);
+    }
+    else{
+      System.out.println("Insufficient balance :");
+    }
+  }
+}
+public class Main{
+  public static void main(String[]args){
+    bankAccount b=new bankAccount();
+
+    Thread t1=new Thread(()->b.deposit(400));
+    Thread t2=new Thread(()->b.withdraw(200));
+    t1.start();
+    t2.start();
+  }
+}
